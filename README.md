@@ -57,6 +57,12 @@ My process follows the ideas in OWASP ASVS, OWASP SAMM and the Microsoft SDL: sh
 
 </details>
 
+## Daily security and QA note
+
+<!-- DAILY:START -->
+**QA note for 10 Dec 2026:** Test the unhappy path: timeouts, empty responses, duplicate submits and partial failures.
+<!-- DAILY:END -->
+
 ## Stack
 
 <p align="center"><a href="#stack"><img src="assets/stack.svg?v=5" alt="Tech stack: Python, TypeScript, Java, Swift, SQL; pytest, Playwright, Selenium, Next.js, FastAPI; GitHub Actions, Jenkins, Docker, Cloudflare; Burp Suite, OWASP ZAP, Postman" width="100%"></a></p>

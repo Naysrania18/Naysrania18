@@ -1,0 +1,126 @@
+[
+ {
+  "topic": "Security",
+  "tip": "Test every object ID in an API for BOLA: swap your ID for another user's and check the server refuses."
+ },
+ {
+  "topic": "QA",
+  "tip": "A flaky test is a bug report about your test design. Fix the wait, the data or the isolation, not the retry count."
+ },
+ {
+  "topic": "Security",
+  "tip": "Rate-limit login, OTP and password-reset endpoints separately; attackers pick the weakest one."
+ },
+ {
+  "topic": "QA",
+  "tip": "Write the failing test first when you fix a bug, so the regression stays caught."
+ },
+ {
+  "topic": "Security",
+  "tip": "Never trust the client for price, role or user ID. Re-derive them on the server."
+ },
+ {
+  "topic": "QA",
+  "tip": "Contract tests catch API drift that end-to-end tests find too late and too slowly."
+ },
+ {
+  "topic": "Security",
+  "tip": "CORS with credentials must never reflect an arbitrary Origin header."
+ },
+ {
+  "topic": "QA",
+  "tip": "Test data should be created per test and cleaned up, never shared across tests."
+ },
+ {
+  "topic": "Security",
+  "tip": "JWT checks: reject alg none, pin the algorithm, validate exp, aud and iss."
+ },
+ {
+  "topic": "QA",
+  "tip": "Boundary values (0, 1, max, max+1) find more defects than random inputs."
+ },
+ {
+  "topic": "Security",
+  "tip": "Use parameterised queries everywhere; escaping by hand is how SQL injection returns."
+ },
+ {
+  "topic": "QA",
+  "tip": "Keep the test pyramid honest: many unit tests, fewer API tests, a handful of UI tests."
+ },
+ {
+  "topic": "Security",
+  "tip": "Session cookies need Secure, HttpOnly and SameSite. Check all three in every response."
+ },
+ {
+  "topic": "QA",
+  "tip": "A coverage number says what ran, not what was asserted. Review the assertions."
+ },
+ {
+  "topic": "Security",
+  "tip": "SSRF: block link-local and private ranges after DNS resolution, not just on the URL string."
+ },
+ {
+  "topic": "QA",
+  "tip": "Run tests in random order now and then to expose hidden dependencies between them."
+ },
+ {
+  "topic": "Security",
+  "tip": "Password reset tokens must be single-use, short-lived and bound to the account."
+ },
+ {
+  "topic": "QA",
+  "tip": "Make failures readable: a good assertion message saves minutes on every red build."
+ },
+ {
+  "topic": "Security",
+  "tip": "File uploads: validate type by content, rename the file, and store it outside the web root."
+ },
+ {
+  "topic": "QA",
+  "tip": "Pin versions in CI and update them on purpose, so a green build means the same thing tomorrow."
+ },
+ {
+  "topic": "Security",
+  "tip": "Log security events (login failure, access denied) but never log secrets or tokens."
+ },
+ {
+  "topic": "QA",
+  "tip": "Test the unhappy path: timeouts, empty responses, duplicate submits and partial failures."
+ },
+ {
+  "topic": "Security",
+  "tip": "Mass assignment: allow-list the fields a client may set, never bind the whole request body."
+ },
+ {
+  "topic": "QA",
+  "tip": "Performance tests need a baseline. Without one a number has no meaning."
+ },
+ {
+  "topic": "Security",
+  "tip": "Check that MFA is enforced on password change and email change, not only at login."
+ },
+ {
+  "topic": "QA",
+  "tip": "Mock at the boundary you own; mocking your own internals makes tests brittle."
+ },
+ {
+  "topic": "Security",
+  "tip": "Open redirects become account takeover when chained with OAuth redirect_uri handling."
+ },
+ {
+  "topic": "QA",
+  "tip": "Accessibility checks belong in CI: missing labels and contrast fail early and cheaply."
+ },
+ {
+  "topic": "Security",
+  "tip": "Scan dependencies and secrets on every pull request, not once a quarter."
+ },
+ {
+  "topic": "QA",
+  "tip": "Name tests after behaviour, e.g. rejects_expired_token, not test_1."
+ },
+ {
+  "topic": "Security",
+  "tip": "Race conditions: test coupon, transfer and invite flows with parallel requests."
+ }
+]
