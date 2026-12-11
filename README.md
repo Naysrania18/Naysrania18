@@ -60,7 +60,7 @@ My process follows the ideas in OWASP ASVS, OWASP SAMM and the Microsoft SDL: sh
 ## Daily security and QA note
 
 <!-- DAILY:START -->
-**QA note for 10 Dec 2026:** Test the unhappy path: timeouts, empty responses, duplicate submits and partial failures.
+**Security note for 11 Dec 2026:** Mass assignment: allow-list the fields a client may set, never bind the whole request body.
 <!-- DAILY:END -->
 
 ## Stack
