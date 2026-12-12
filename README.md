@@ -60,7 +60,7 @@ My process follows the ideas in OWASP ASVS, OWASP SAMM and the Microsoft SDL: sh
 ## Daily security and QA note
 
 <!-- DAILY:START -->
-**Security note for 11 Dec 2026:** Mass assignment: allow-list the fields a client may set, never bind the whole request body.
+**QA note for 12 Dec 2026:** Performance tests need a baseline. Without one a number has no meaning.
 <!-- DAILY:END -->
 
 ## Stack
