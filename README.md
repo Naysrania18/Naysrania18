@@ -60,7 +60,7 @@ My process follows the ideas in OWASP ASVS, OWASP SAMM and the Microsoft SDL: sh
 ## Daily security and QA note
 
 <!-- DAILY:START -->
-**Security note for 13 Dec 2026:** Check that MFA is enforced on password change and email change, not only at login.
+**QA note for 14 Dec 2026:** Mock at the boundary you own; mocking your own internals makes tests brittle.
 <!-- DAILY:END -->
 
 ## Stack
