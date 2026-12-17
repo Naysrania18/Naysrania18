@@ -60,7 +60,7 @@ My process follows the ideas in OWASP ASVS, OWASP SAMM and the Microsoft SDL: sh
 ## Daily security and QA note
 
 <!-- DAILY:START -->
-**QA note for 16 Dec 2026:** Accessibility checks belong in CI: missing labels and contrast fail early and cheaply.
+**Security note for 17 Dec 2026:** Scan dependencies and secrets on every pull request, not once a quarter.
 <!-- DAILY:END -->
 
 ## Stack
