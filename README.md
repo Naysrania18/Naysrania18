@@ -60,7 +60,7 @@ My process follows the ideas in OWASP ASVS, OWASP SAMM and the Microsoft SDL: sh
 ## Daily security and QA note
 
 <!-- DAILY:START -->
-**Security note for 17 Dec 2026:** Scan dependencies and secrets on every pull request, not once a quarter.
+**QA note for 18 Dec 2026:** Name tests after behaviour, e.g. rejects_expired_token, not test_1.
 <!-- DAILY:END -->
 
 ## Stack
