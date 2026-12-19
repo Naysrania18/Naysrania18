@@ -60,7 +60,7 @@ My process follows the ideas in OWASP ASVS, OWASP SAMM and the Microsoft SDL: sh
 ## Daily security and QA note
 
 <!-- DAILY:START -->
-**QA note for 18 Dec 2026:** Name tests after behaviour, e.g. rejects_expired_token, not test_1.
+**Security note for 19 Dec 2026:** Race conditions: test coupon, transfer and invite flows with parallel requests.
 <!-- DAILY:END -->
 
 ## Stack
