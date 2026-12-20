@@ -60,7 +60,7 @@ My process follows the ideas in OWASP ASVS, OWASP SAMM and the Microsoft SDL: sh
 ## Daily security and QA note
 
 <!-- DAILY:START -->
-**Security note for 19 Dec 2026:** Race conditions: test coupon, transfer and invite flows with parallel requests.
+**Security note for 20 Dec 2026:** Test every object ID in an API for BOLA: swap your ID for another user's and check the server refuses.
 <!-- DAILY:END -->
 
 ## Stack
