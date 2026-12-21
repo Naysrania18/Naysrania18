@@ -60,7 +60,7 @@ My process follows the ideas in OWASP ASVS, OWASP SAMM and the Microsoft SDL: sh
 ## Daily security and QA note
 
 <!-- DAILY:START -->
-**Security note for 20 Dec 2026:** Test every object ID in an API for BOLA: swap your ID for another user's and check the server refuses.
+**QA note for 21 Dec 2026:** A flaky test is a bug report about your test design. Fix the wait, the data or the isolation, not the retry count.
 <!-- DAILY:END -->
 
 ## Stack
