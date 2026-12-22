@@ -60,7 +60,7 @@ My process follows the ideas in OWASP ASVS, OWASP SAMM and the Microsoft SDL: sh
 ## Daily security and QA note
 
 <!-- DAILY:START -->
-**QA note for 21 Dec 2026:** A flaky test is a bug report about your test design. Fix the wait, the data or the isolation, not the retry count.
+**Security note for 22 Dec 2026:** Rate-limit login, OTP and password-reset endpoints separately; attackers pick the weakest one.
 <!-- DAILY:END -->
 
 ## Stack
