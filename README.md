@@ -60,7 +60,7 @@ My process follows the ideas in OWASP ASVS, OWASP SAMM and the Microsoft SDL: sh
 ## Daily security and QA note
 
 <!-- DAILY:START -->
-**Security note for 22 Dec 2026:** Rate-limit login, OTP and password-reset endpoints separately; attackers pick the weakest one.
+**QA note for 23 Dec 2026:** Write the failing test first when you fix a bug, so the regression stays caught.
 <!-- DAILY:END -->
 
 ## Stack
