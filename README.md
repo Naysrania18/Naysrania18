@@ -60,7 +60,7 @@ My process follows the ideas in OWASP ASVS, OWASP SAMM and the Microsoft SDL: sh
 ## Daily security and QA note
 
 <!-- DAILY:START -->
-**QA note for 23 Dec 2026:** Write the failing test first when you fix a bug, so the regression stays caught.
+**Security note for 24 Dec 2026:** Never trust the client for price, role or user ID. Re-derive them on the server.
 <!-- DAILY:END -->
 
 ## Stack
