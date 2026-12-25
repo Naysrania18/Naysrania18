@@ -60,7 +60,7 @@ My process follows the ideas in OWASP ASVS, OWASP SAMM and the Microsoft SDL: sh
 ## Daily security and QA note
 
 <!-- DAILY:START -->
-**Security note for 24 Dec 2026:** Never trust the client for price, role or user ID. Re-derive them on the server.
+**QA note for 25 Dec 2026:** Contract tests catch API drift that end-to-end tests find too late and too slowly.
 <!-- DAILY:END -->
 
 ## Stack
