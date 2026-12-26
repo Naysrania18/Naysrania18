@@ -60,7 +60,7 @@ My process follows the ideas in OWASP ASVS, OWASP SAMM and the Microsoft SDL: sh
 ## Daily security and QA note
 
 <!-- DAILY:START -->
-**QA note for 25 Dec 2026:** Contract tests catch API drift that end-to-end tests find too late and too slowly.
+**Security note for 26 Dec 2026:** CORS with credentials must never reflect an arbitrary Origin header.
 <!-- DAILY:END -->
 
 ## Stack
