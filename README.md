@@ -60,7 +60,7 @@ My process follows the ideas in OWASP ASVS, OWASP SAMM and the Microsoft SDL: sh
 ## Daily security and QA note
 
 <!-- DAILY:START -->
-**Security note for 26 Dec 2026:** CORS with credentials must never reflect an arbitrary Origin header.
+**QA note for 27 Dec 2026:** Test data should be created per test and cleaned up, never shared across tests.
 <!-- DAILY:END -->
 
 ## Stack
