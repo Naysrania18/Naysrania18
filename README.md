@@ -60,7 +60,7 @@ My process follows the ideas in OWASP ASVS, OWASP SAMM and the Microsoft SDL: sh
 ## Daily security and QA note
 
 <!-- DAILY:START -->
-**QA note for 27 Dec 2026:** Test data should be created per test and cleaned up, never shared across tests.
+**Security note for 28 Dec 2026:** JWT checks: reject alg none, pin the algorithm, validate exp, aud and iss.
 <!-- DAILY:END -->
 
 ## Stack
