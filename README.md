@@ -60,7 +60,7 @@ My process follows the ideas in OWASP ASVS, OWASP SAMM and the Microsoft SDL: sh
 ## Daily security and QA note
 
 <!-- DAILY:START -->
-**Security note for 28 Dec 2026:** JWT checks: reject alg none, pin the algorithm, validate exp, aud and iss.
+**QA note for 29 Dec 2026:** Boundary values (0, 1, max, max+1) find more defects than random inputs.
 <!-- DAILY:END -->
 
 ## Stack
