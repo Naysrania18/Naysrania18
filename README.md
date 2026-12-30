@@ -60,7 +60,7 @@ My process follows the ideas in OWASP ASVS, OWASP SAMM and the Microsoft SDL: sh
 ## Daily security and QA note
 
 <!-- DAILY:START -->
-**QA note for 29 Dec 2026:** Boundary values (0, 1, max, max+1) find more defects than random inputs.
+**Security note for 30 Dec 2026:** Use parameterised queries everywhere; escaping by hand is how SQL injection returns.
 <!-- DAILY:END -->
 
 ## Stack
