@@ -60,7 +60,7 @@ My process follows the ideas in OWASP ASVS, OWASP SAMM and the Microsoft SDL: sh
 ## Daily security and QA note
 
 <!-- DAILY:START -->
-**Security note for 30 Dec 2026:** Use parameterised queries everywhere; escaping by hand is how SQL injection returns.
+**QA note for 31 Dec 2026:** Keep the test pyramid honest: many unit tests, fewer API tests, a handful of UI tests.
 <!-- DAILY:END -->
 
 ## Stack
