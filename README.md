@@ -60,7 +60,7 @@ My process follows the ideas in OWASP ASVS, OWASP SAMM and the Microsoft SDL: sh
 ## Daily security and QA note
 
 <!-- DAILY:START -->
-**QA note for 31 Dec 2026:** Keep the test pyramid honest: many unit tests, fewer API tests, a handful of UI tests.
+**Security note for 01 Jan 2027:** Session cookies need Secure, HttpOnly and SameSite. Check all three in every response.
 <!-- DAILY:END -->
 
 ## Stack
