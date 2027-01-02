@@ -60,7 +60,7 @@ My process follows the ideas in OWASP ASVS, OWASP SAMM and the Microsoft SDL: sh
 ## Daily security and QA note
 
 <!-- DAILY:START -->
-**Security note for 01 Jan 2027:** Session cookies need Secure, HttpOnly and SameSite. Check all three in every response.
+**QA note for 02 Jan 2027:** A coverage number says what ran, not what was asserted. Review the assertions.
 <!-- DAILY:END -->
 
 ## Stack
